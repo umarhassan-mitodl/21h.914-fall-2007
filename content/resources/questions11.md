@@ -4,8 +4,6 @@ description: Study questions for the lecture session on the the Holocaust.
 file: /courses/21h-914-jewish-history-from-biblical-to-modern-times-fall-2007/b651bdc6a093e8b1b9bbda08d8380f81_questions11.pdf
 file_size: 12945
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
